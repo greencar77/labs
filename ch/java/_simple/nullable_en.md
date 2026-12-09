@@ -1,6 +1,6 @@
 Try out different cases of @Nullable etc annotations in JSpecify.
 
-Questions
+Steps/Questions
 =
 1) Is alert given if @Nullable getter is called within ternary operator, like `alpha.getAddress() == null? "Nothing" : alpha.getAddress().length()`? (Q6VS)
 2) Is alert given if the @NonNullable object is checked with ternary operator? (Q3B5)
